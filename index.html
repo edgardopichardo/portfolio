@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="gradient-mesh">
+    <!-- SECTION: Header / Hero -->
+    <header class="site-header">
+      <div class="container hero">
+        <div class="hero-text">
+          <p class="eyebrow">Web Developer Portfolio</p>
+          <h1>Edgardo Pichardo</h1>
+          <p class="subtitle">
+            Full-stack developer crafting clean, accessible, and performant web
+            experiences.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card shadow-dramatic gradient-border">
+          <p class="hero-tag">Currently available for freelance work!</p>
+          <ul class="hero-meta">
+            <li>
+              <span class="label">Location</span
+              ><span class="value">Dominican Republic · GMT -4</span>
+            </li>
+            <li>
+              <span class="label">Focus</span
+              ><span class="value">HTML · CSS · JS · UX</span>
+            </li>
+            <li>
+              <span class="label">Experience</span
+              ><span class="value">0 years</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION: About -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About Me</h2>
+          <div class="accent-line"></div>
+          <p>
+            I'm a full-stack web developer focused on building thoughtful,
+            user-centered apps. I enjoy turning complex problems into
+            simple, beautiful, and intuitive solutions using semantic HTML,
+            modern CSS, and JavaScript.
+          </p>
+          <p>
+            When I'm not coding, you'll find me sketching UI ideas, reading
+            about accessibility, or experimenting with new design systems.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECTION: Projects -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="accent-line"></div>
+          <div class="projects-grid">
+            <article class="card shadow-soft">
+              <h3>DevNotes</h3>
+              <p class="card-tag">React · Local Storage · Responsive</p>
+              <p>
+                A minimalist note-taking web app for developers, featuring
+                keyboard shortcuts, tag filtering, and offline support.
+              </p>
+            </article>
+
+            <article class="card shadow-soft">
+              <h3>Launch Landing</h3>
+              <p class="card-tag">HTML · CSS · Vanilla JS</p>
+              <p>
+                A clean marketing landing page template with smooth scrolling
+                navigation, animated hero, and mobile-first layout.
+              </p>
+            </article>
+
+            <article class="card shadow-soft">
+              <h3>Appointment Scheduler</h3>
+              <p class="card-tag">HTML · CSS · Vanilla JS</p>
+              <p>
+                A simple appointment scheduler app demonstrating accessible form controls,
+                tabs, and tooltips built with semantic HTML and ARIA.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="accent-line"></div>
+          <div class="skills-grid">
+            <div class="skills-group">
+              <h3>Core</h3>
+              <ul>
+                <li>Semantic HTML5</li>
+                <li>Modern CSS (Flexbox, Grid)</li>
+                <li>Vanilla JavaScript (ES6+)</li>
+              </ul>
+            </div>
+            <div class="skills-group">
+              <h3>Frameworks</h3>
+              <ul>
+                <li>React (Hooks)</li>
+                <li>Next.js basics</li>
+                <li>Component-driven development</li>
+              </ul>
+            </div>
+            <div class="skills-group">
+              <h3>Craft</h3>
+              <ul>
+                <li>Responsive design</li>
+                <li>Accessibility (WCAG)</li>
+                <li>Design systems & prototyping</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: Contact -->
+      <section id="contact" class="section section-alt">
+        <div class="container contact">
+          <h2>Contact</h2>
+          <div class="accent-line"></div>
+          <p>
+            Have a project in mind or just want to say hello? I'd love to hear
+            from you! Email me at <a href="mailto:edgardopichardo@gmail.com" class="contact-link">edgardopichardo@gmail.com</a> or connect with me on LinkedIn: <a href="https://www.linkedin.com/in/edgardopichardo" class="contact-link">edgardopichardo</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION: Footer -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Edgardo Pichardo. All rights reserved.</p>
+        <p id="last-updated" aria-live="polite" class="last-updated"></p>
+      </div>
+      <script src="script.js"></script>
+    </footer>
+  </body>
+</html>
